@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+
+    <!--favicon-->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!--remix icon-->
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+    <title>Company Profile</title>
+</head>
+<body>
+    <!-- Navbar -->
+     <div class="navbar">
+        <div class="container">
+            <div class="navbar-box">
+                <div class="logo">
+                    <h1><span>Hal</span> Phone</h1>
+                </div>
+                <ul class="menu">
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#layanan">Tentang</a></li>
+                    <li><a href="#produk">Produk</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+               
+            </div>
+        </div>
+     </div>
+     <!--Navbar-->
+
+     <!--Hero-->
+     <section id="beranda">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-box">
+                    <div class="box">
+                        <p id="greeting" class="greeting-text"></p>
+                        <h2> Hal Phone <span>- Your Trusted iPhone Store</span></h2>
+                        <p>
+                            Dari iPhone terbaru hingga pilihan second berkondisi istimewa, 
+                            kami menyediakan kualitas terbaik untuk pengalaman yang lebih maksimal. 
+                            Setiap unit dipilih dengan teliti demi kenyamananmu.
+                        </p>
+                    <a href="#layanan">Lebih Detail</a>
+                    </div>
+                    <div class="box">
+                        <img src="image/homepage.jpg" alt="hero image">
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!--Hero-->
+    
+     <!--Tentang-->
+     <section id="layanan">
+        <div class="layanan">
+            <div class="container">
+                <h1 class="title-layanan">Apa Itu <span>Hal</span> Phone?</h1>
+            <p class="layanan-desc">
+                Hal Phone adalah platform katalog iPhone yang menampilkan berbagai pilihan iPhone baru dan iPhone second berkualitas,
+                lengkap dengan gambar dan harga terbaru.
+                Melalui website ini, kamu bisa melihat-lihat produk terlebih dahulu tanpa harus datang ke store.
+            </p>
+            <p class="layanan-desc">
+                Untuk pembelian, proses dilakukan melalui WhatsApp agar lebih mudah dan cepat. 
+                Transaksi dapat dilakukan secara COD di rumah konsumen atau langsung di store, 
+                sehingga kamu bisa memastikan kondisi barang secara langsung sebelum membeli. 
+                Kami tidak melayani pengiriman untuk menjaga keamanan dan transparansi dalam setiap transaksi.
+            </p>
+            <p class="layanan-desc">
+                Hal Phone hadir untuk membantu kamu memilih iPhone yang tepat, dengan cara yang lebih praktis, aman, dan nyaman.
+            </p>
+
+                <h2 class="title-layanan">Keunggulan Kami</h2>
+                <div class="layanan-box">
+                    <div class="box">
+                        <i class="ri-heart-3-fill ri-2x"></i>
+                        <h2>Original Produk</h2>
+                        <p>Semua produk ini hanya ibox, digimap dan blibli yang dijual di Indonesia</p>
+                    </div>
+                    <div class="box">
+                        <i class="ri-price-tag-3-fill ri-2x"></i>
+                        <h2>Harga Terjangkau</h2>
+                        <p>Produk harga di store kami lebih terjangkau dari yang lain</p>
+                    </div>
+                    <div class="box">
+                        <i class="ri-magic-fill ri-2x"></i>
+                        <h2>Terjual 2.000</h2>
+                        <p>Semua produk telah terjual lebih dari 5000 iPhone, dengan menggunakan sistem kami</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+     <!--Tentang-->
+
+     <!-- Produk -->
+      <section id="produk">
+        <div class="produk">
+            <div class="container">
+                <div class="produk-box">
+                    <h1>Etalase Kami</h1>
+                    <ul>
+                        <li class="active">All Product</li>
+                        <li>New</li>
+                        <li>Second</li>
+                    </ul>
+
+                    <div class="produk-list">
+                        <div class="produk-item" data-filter="new">
+                            <img src="image/ip17.png" alt="">
+                            <h5>iPhone 17 Pro Max - 256gb</h5>
+                            <p class="harga">Rp 28.500.000</p>
+                            <button class="btn-beli">Beli</button>
+                        </div>
+
+                        <div class="produk-item" data-filter="second">
+                            <img src="image/ip15.png" alt="">
+                            <h5>iPhone 15 - 128gb</h5>
+                            <p class="harga">Rp 8.500.000</p>
+                            <button class="btn-beli">Beli</button>
+                        </div>
+
+                        <div class="produk-item" data-filter="second">
+                            <img src="image/ip13.png" alt="">
+                            <h5>iPhone 13 - 128gb</h5>
+                            <p class="harga">Rp 5.300.000</p>
+                            <button class="btn-beli">Beli</button>
+                        </div>
+
+                        <div class="produk-item" data-filter="second">
+                            <img src="image/ip11.png" alt="">
+                            <h5>iPhone 11 - 64gb</h5>
+                            <p class="harga">Rp 3.500.000</p>
+                            <button class="btn-beli">Beli</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <section id="kontak">
+        <div class="footer" id="kontak">
+            <div class="box">
+                <p>&copy;copyright 2025 by <span> Harz </span>- All Right Reserved</p>
+            </div>
+            <div class="box">
+                <i class="ri-whatsapp-fill ri-2x"></i>
+                <i class="ri-facebook-fill ri-2x"></i>
+                <i class="ri-instagram-fill ri-2x"></i>
+                <i class="ri-twitter-fill ri-2x"></i>
+            </div>
+        </div>
+      </section>
+     <!--js-->
+     <script src="js/script.js"></script>
+</body>
+</html>
